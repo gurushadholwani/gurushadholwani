@@ -24,6 +24,10 @@ Third-year engineering student with an interest in software development, artific
 
 Interested in hackathons, ideathons, open-source contributions, innovation and collaborative software development.
 
+### GitHub Activity
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=gurushadholwani&theme=github-dark&hide_border=true)
+
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gurusha-dholwani-81764432b/)
